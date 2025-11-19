@@ -14,6 +14,8 @@ export default {
     "settings_auto_rename_files_desc": "笔记（md/canvas）名称变化时，如果附件文件名称中包含“${notename}”，自动重命名附件文件。",
     "settings_auto_delete_folder": "自动删除附件文件夹",
     "settings_auto_delete_folder_desc": "笔记（md/canvas）删除时，如果附件文件夹名称中包含“${filename}”，自动删除附件文件夹。",
+    "settings_hide_info_in_status_bar": "在状态栏中隐藏状态信息",
+    "settings_hide_info_in_status_bar_desc": "关闭此选项时，当附件文件夹被隐藏时，状态栏会显示“附件文件夹已隐藏”。启用此选项将阻止状态栏显示该信息。",
     "command_toggle_attachment_folder_visibility": "切换附件文件夹的“显示/隐藏”",
     "status_attachment_folder_visibility": "附件文件夹已隐藏",
     "command_localization_remote_attachments": "下载远程图片",

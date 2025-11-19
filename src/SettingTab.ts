@@ -100,5 +100,16 @@ export class SettingTab extends PluginSettingTab {
                     this.plugin.settings.autoDeleteFolder = value;
                     await this.plugin.saveSettings();
                 }));
+    
+        new Setting(containerEl)
+            .setName(lang.get("settings_hide_info_in_status_bar"))
+            .setDesc(lang.get("settings_hide_info_in_status_bar_desc"))
+            .addToggle(toggle => toggle
+                .setValue(this.plugin.settings.hideInfoInStatusBar)
+                .onChange(async (value: boolean) => {
+                    this.plugin.settings.hideInfoInStatusBar = value;
+                    await this.plugin.saveSettings();
+                    await this.plugin.hideFolder.refresh();
+                }));
     }
 }

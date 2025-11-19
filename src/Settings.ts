@@ -9,6 +9,7 @@ export interface Settings {
     autoRenameFolder: boolean;
     autoRenameFiles: boolean;
     autoDeleteFolder: boolean;
+    hideInfoInStatusBar: boolean;
 }
 
 const _notename = "${notename}";
@@ -24,6 +25,7 @@ export const DEFAULT_SETTINGS: Settings = {
     autoRenameFolder: true,
     autoRenameFiles: true,
     autoDeleteFolder: false,
+    hideInfoInStatusBar: false,
 }
 
 export const containsFilenameOrNotename = (settings: Settings) => {

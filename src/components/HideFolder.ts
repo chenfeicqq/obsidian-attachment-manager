@@ -28,7 +28,11 @@ export class HideFolder {
 
         // This adds a status bar item to the bottom of the app. Does not work on mobile apps.
         this.statusBarItem = this.plugin.addStatusBarItem();
-        this.statusBarItem.setText(this.plugin.settings.hideFolder ? lang.get("status_attachment_folder_visibility") : "");
+        this.statusBarItem.setText(
+            (this.plugin.settings.hideFolder && !this.plugin.settings.hideInfoInStatusBar)
+                ? lang.get("status_attachment_folder_visibility")
+                : ""
+        );
 
         // This adds a command that can be triggered anywhere
         this.plugin.addCommand({
@@ -53,7 +57,11 @@ export class HideFolder {
 
     async refresh() {
         setIcon(this.ribbonIconButton, this.plugin.settings.hideFolder ? "eye-off" : "eye");
-        this.statusBarItem.setText(this.plugin.settings.hideFolder ? lang.get("status_attachment_folder_visibility") : "");
+        this.statusBarItem.setText(
+            (this.plugin.settings.hideFolder && !this.plugin.settings.hideInfoInStatusBar)
+                ? lang.get("status_attachment_folder_visibility")
+                : ""
+        );
         await this.refreshFolders();
     }
 

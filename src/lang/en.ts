@@ -14,6 +14,8 @@ export default {
     "settings_auto_rename_files_desc": "When renaming note(\"md/canvas\"), automatically rename attachment files if file name contains \"${notename}\".",
     "settings_auto_delete_folder": "Automatically delete attachment folder",
     "settings_auto_delete_folder_desc": "When deleting note(\"md/canvas\"), automatically delete attachment folder if folder name contains \"${filename}\".",
+    "settings_hide_info_in_status_bar": "Hide status in the status bar",
+    "settings_hide_info_in_status_bar_desc": "When disabled, \"Attachment folders are hidden\" will be displayed in the status bar whenever attachment folders are hidden. Enabling this prevents the status message from appearing.",
     "command_toggle_attachment_folder_visibility": "Toggle visibility of attachment folder",
     "status_attachment_folder_visibility": "Attachment folders are hidden.",
     "command_localization_remote_attachments": "Download remote images",
