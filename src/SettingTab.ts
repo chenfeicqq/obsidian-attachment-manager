@@ -62,6 +62,7 @@ export class SettingTab extends PluginSettingTab {
 
         new Setting(containerEl)
             .setName(lang.get('settings_aero_folder'))
+            .setDesc(lang.get("settings_aero_folder_desc"))
             .addToggle(toggle => toggle
                 .setValue(this.plugin.settings.aeroFolder)
                 .onChange(async (value: boolean) => {
@@ -99,6 +100,17 @@ export class SettingTab extends PluginSettingTab {
                 .onChange(async (value: boolean) => {
                     this.plugin.settings.autoDeleteFolder = value;
                     await this.plugin.saveSettings();
+                }));
+    
+        new Setting(containerEl)
+            .setName(lang.get("settings_hide_info_in_status_bar"))
+            .setDesc(lang.get("settings_hide_info_in_status_bar_desc"))
+            .addToggle(toggle => toggle
+                .setValue(this.plugin.settings.hideInfoInStatusBar)
+                .onChange(async (value: boolean) => {
+                    this.plugin.settings.hideInfoInStatusBar = value;
+                    await this.plugin.saveSettings();
+                    await this.plugin.hideFolder.refresh();
                 }));
     }
 }
