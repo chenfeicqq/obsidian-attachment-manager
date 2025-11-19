@@ -62,6 +62,7 @@ export class SettingTab extends PluginSettingTab {
 
         new Setting(containerEl)
             .setName(lang.get('settings_aero_folder'))
+            .setDesc(lang.get("settings_aero_folder_desc"))
             .addToggle(toggle => toggle
                 .setValue(this.plugin.settings.aeroFolder)
                 .onChange(async (value: boolean) => {
