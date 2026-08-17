@@ -49,6 +49,7 @@ export class HideFolder {
             });
         });
         this.mutationObserver.observe(window.document, { childList: true, subtree: true });
+        this.refresh();
     }
 
     async refresh() {
